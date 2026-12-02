@@ -1,0 +1,6 @@
+{
+  "name": "Smart UniChoice",
+  "description": "Nền tảng hỗ trợ học sinh THPT giảm quá tải lựa chọn phương thức xét tuyển đại học, thấu hiểu bản thân, mô phỏng kịch bản và ra quyết định có căn cứ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+
+  /* Mệnh Mộc (Botanical Wood) + Chủ đạo Vàng Cam (Golden Amber & Warm Orange) */
+  --bg-canvas: #F1F6F2;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #F7FAF7;
+  --bg-subtle: #E6EFE8;
+  --bg-wood-deep: #132A24;
+  --bg-wood-mid: #1B3B32;
+  --border-hairline: #D7E3DA;
+  --border-strong: #B8CCC0;
+
+  /* Primary Accents */
+  --accent-amber: #D97706;
+  --accent-orange: #EA580C;
+  --accent-gold: #F59E0B;
+  --accent-wood: #15803D;
+  --accent-jade: #0F766E;
+
+  /* Semantic States */
+  --status-green: #15803D;
+  --status-amber: #D97706;
+  --status-red: #DC2626;
+
+  --text-primary: #13241E;
+  --text-secondary: #3D574C;
+  --text-muted: #5F786D;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-size: 14.25px;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    margin: 0;
+  }
+
+  h1, h2, .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    text-wrap: balance;
+  }
+
+  select, input, textarea {
+    color-scheme: light;
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E8F0EA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B8CCC0;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8FA99B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
